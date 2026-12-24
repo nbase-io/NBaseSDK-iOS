@@ -43,8 +43,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "NBase",
-                      url: "\(release)/3.0.69/NBase.zip",
-                      checksum: "7ee5e110d78d9b35fdbffcdacf52ffc75fbedff123dbdb1adadac81af96e64f1"),
+                      url: "\(release)/3.0.70/NBase.zip",
+                      checksum: "d07e271a90386ef5d58980c25fe93dd674357a7ddac04c2d42e9cf94c01cf09e"),
         .binaryTarget(name: "AdapterProviderGoogle",
                       url: "\(release)/3.0.58/AdapterProviderGoogle.zip",
                       checksum: "67953bd8d8281ff71a6b017a0968d8d5e03f6e11f39ecf269f59fe465e3c3edf"),
@@ -70,8 +70,8 @@ let package = Package(
                       url: "\(release)/3.0.58/AdapterProviderX.zip",
                       checksum: "990e4903b834a3ea777db3b386792ef7d31328346271ddb2d4ef4b40a8f23fa1"),
         .binaryTarget(name: "AdapterAdStage",
-                      url: "\(release)/3.0.14/AdapterAdStage.zip",
-                      checksum: "2bc78c650c84dde742334dac7c3b0ae5f1e490f5f9f29f57662a0ca33612ef9b"),
+                      url: "\(release)/3.0.15/AdapterAdStage.zip",
+                      checksum: "048b4968e02eaf93c16f0a405bc5f814cdb1681a329fc41acae1616b3823f3b1"),
 
         // A binary target cannot declare dependencies, so these empty targets carry them.
         .target(name: "NBaseDependencies", dependencies: [
